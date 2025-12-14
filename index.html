@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chapt 43 to 48 assign</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <a href="#" id="myLink">Click me</a>
+
+
+    <h2>Mobile Phones</h2>
+
+    <img  src="./assets/mobile.1.webp" alt="Mobile 1" class="mobile">
+    <img  src="./assets/mobile.2.jpg" alt="Mobile 2" class="mobile">
+    <img  src="./assets/mobile.3.webp" alt="Mobile 3" class="mobile">
+
+
+    <h2>Student Records</h2>
+
+<table>
+    <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Class</th>
+        <th>Action</th>
+    </tr>
+
+    <tr>
+        <td>1</td>
+        <td>Ali</td>
+        <td>10</td>
+        <td><button onclick="deleteRow(this)">Delete</button></td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>Ahmed</td>
+        <td>9</td>
+        <td><button onclick="deleteRow(this)">Delete</button></td>
+    </tr>
+    <tr>
+        <td>3</td>
+        <td>Sara</td>
+        <td>8</td>
+        <td><button onclick="deleteRow(this)">Delete</button></td>
+    </tr>
+    <tr>
+        <td>4</td>
+        <td>Usman</td>
+        <td>10</td>
+        <td><button onclick="deleteRow(this)">Delete</button></td>
+    </tr>
+    <tr>
+        <td>5</td>
+        <td>Hina</td>
+        <td>9</td>
+        <td><button onclick="deleteRow(this)">Delete</button></td>
+    </tr>
+    <tr>
+        <td>6</td>
+        <td>Mark</td>
+        <td>8</td>
+        <td><button onclick="deleteRow(this)">Delete</button></td>
+    </tr>
+    <tr>
+        <td>7</td>
+        <td>Ayesha</td>
+        <td>10</td>
+        <td><button onclick="deleteRow(this)">Delete</button></td>
+    </tr>
+    <tr>
+        <td>8</td>
+        <td>Bilal</td>
+        <td>9</td>
+        <td><button onclick="deleteRow(this)">Delete</button></td>
+    </tr>
+    <tr>
+        <td>9</td>
+        <td>Saad</td>
+        <td>8</td>
+        <td><button onclick="deleteRow(this)">Delete</button></td>
+    </tr>
+    <tr>
+        <td>10</td>
+        <td>Zain</td>
+        <td>10</td>
+        <td><button onclick="deleteRow(this)">Delete</button></td>
+    </tr>
+    <tr>
+        <td>11</td>
+        <td>Kashif</td>
+        <td>11</td>
+        <td><button onclick="deleteRow(this)">Delete</button></td>
+    </tr>
+</table>
+
+
+    <h2>Mouse Over Image</h2>
+
+    <img 
+        src="./assets/mobile.4.webp" 
+        id="myImage" 
+        width="300"
+        onmouseover="changeImage()"
+        onmouseout="resetImage()"
+        alt="mobile 4"
+    >
+
+
+    <h2>Counter</h2>
+
+    <button onclick="decrease()">- Decrease</button>
+    <span id="counter">0</span>
+    <button onclick="increase()">+ Increase</button>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="app.js"></script>
+</body>
+</html>
